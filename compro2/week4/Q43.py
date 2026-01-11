@@ -1,0 +1,5 @@
+num=int(input("Enter a number: "))
+print(f'based on 10 = {num}')
+print(f'based on 2 = {bin(num)}')
+print(f'based on 8 = {oct(num)}')
+print(f'based on 16 = {hex(num)}')
